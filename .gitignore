@@ -1,0 +1,21 @@
+# Build output
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Core dumps from segfaults
+core
+core.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
